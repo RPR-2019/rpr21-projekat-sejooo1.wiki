@@ -15,6 +15,7 @@
 7. Da li postoji maksimalan i/ili minimalan broj zaposlenika/klijenata?
 8. Da li jedan klijent može imati više zahtjeva za kompaniju?
 9. Da li jedan uposlenik može obrađivati više zahtjeva?
+10. Treba li omogućiti pretragu zaposlenih po imenu, prezimenu i nekim drugim karakteristikama?
 
 ### Ostalo
 1. Da li postoji nešto što posebno želite da naglasite što bi ova aplikacija trebala da nudi?
