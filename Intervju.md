@@ -19,3 +19,21 @@
 
 ### Ostalo
 1. Da li postoji nešto što posebno želite da naglasite što bi ova aplikacija trebala da nudi?
+
+### Odgovori - Generalna pitanja o temi:
+1. Svrha ove aplikacije je da olakšate jednoj softverskoj firmi komunikaciju i vođenje evidencije o klijentima. Sve potrebne informacije koje su vezane rad na klijentskim projektima će se nalaziti na jednom mjestu.
+2. Postoji jedan admin koji dodaje klijente i sve potrebne informacije, evidentira moguće sastanke, dodjeljuje taskove uposlenicima i sl.
+3. Aplikacija se kreira za jednu softversku kompaniju.
+4. https://www.youtube.com/watch?v=8dgb_z0q3ds
+
+### Odgovori - Pitanja o izgledu i funkcionalnostima aplikacije
+1. Mogući korisnici aplikacije su admin, uposlenik i klijent. Svi imaju posebno određene funkcionalnosti koje mogu koristiti u aplikaciji. Prilikom registracije birate opciju da li ste uposlenik ili klijent. Admin je samo jedan i za njega nije potrebna registracija. On će dobiti samo svoje pristupne podatke.
+2. Kompanija ne treba imati posebne odjele.
+3. Klijenti trebaju vidjeti u kojoj fazi je njihov projekat, koji postotak projekta je završen, da li imaju sastanak sa kompanijom i mogu ostavljati određene poruke i komentare, te vidjeti odgovore na iste.
+4. Statistika je poželjna. Možete u vidu dijagrama prikazati koji postotak projekta je završen i to tako za svaki projekat. Ako imate neke bolje ideje za statistiku, budite slobodni da ih dodate.
+5. Ne, administrator je tu da dodaje klijente, da zakazuje sastanke i slično. Nema nikakve veze sa uposlenicima, osim da im eventualno dodijeli neki zadatak.
+6. Da, engleski i bosanski jezik.
+7. Ne.
+8. Da, jedan klijent može imati više projekata sa kompanijom.
+9. Da, jedan uposlenik može istovremeno raditi više zadataka.
+10. Potrebno je omogućiti pretragu po klijentima ili projektima.  
